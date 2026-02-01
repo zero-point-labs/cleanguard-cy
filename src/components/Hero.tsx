@@ -212,7 +212,7 @@ export default function Hero() {
               {/* Stats row */}
               <div className="grid grid-cols-2 gap-3 sm:gap-4">
                 <div className="bg-white/5 rounded-xl sm:rounded-2xl p-3 sm:p-4 border border-white/10">
-                  <div className="text-2xl sm:text-3xl font-bold text-white mb-0.5 sm:mb-1">10K+</div>
+                  <div className="text-2xl sm:text-3xl font-bold text-white mb-0.5 sm:mb-1">1K+</div>
                   <div className="text-xs sm:text-sm text-gray-400">Χώροι Προστατευμένοι</div>
                 </div>
                 <div className="bg-white/5 rounded-xl sm:rounded-2xl p-3 sm:p-4 border border-white/10">

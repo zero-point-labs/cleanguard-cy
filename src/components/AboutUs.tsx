@@ -9,7 +9,7 @@ import { R2_ASSETS } from '@/lib/r2-config'
 
 const stats = [
   { 
-    number: "10K+", 
+    number: "1K+", 
     label: "Χώροι Προστατευμένοι", 
     icon: Users,
     gradient: "from-green-500 to-emerald-500" 

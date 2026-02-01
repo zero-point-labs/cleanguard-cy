@@ -5,7 +5,7 @@ import { motion } from 'framer-motion'
 import { ArrowRight, Shield, Users, Award, Clock, CheckCircle, Phone, Calendar, MapPin } from 'lucide-react'
 
 const stats = [
-  { number: '10K+', label: 'Χώροι Προστατευμένοι' },
+  { number: '1K+', label: 'Χώροι Προστατευμένοι' },
   { number: '15+', label: 'Χρόνια Εμπειρίας' },
   { number: '24/7', label: 'Διαθεσιμότητα' },
   { number: '100%', label: 'Ικανοποίηση Πελατών' }
